@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Huely — Cold-pressed juice</title>
+  <meta name="description" content="Huely cold-pressed juice. Fruit and greens that change colour with your day. Pick a mood, pour a hue.">
+  <meta name="theme-color" content="#2f6178">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%238cc628'/%3E%3Ccircle cx='24' cy='12' r='11' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+  <link rel="preload" as="image" href="assets/img/hero-poster.jpg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <a class="logo" href="#top" aria-label="Huely home">
+      <span class="logo-mark" aria-hidden="true"><i></i><i></i></span>
+      <span class="logo-word">HUELY</span>
+    </a>
+    <nav class="main-nav" aria-label="Primary">
+      <a href="#range">Shop</a>
+      <a href="#story">Our story</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-utils">
+      <a class="phone" href="tel:18004004835">1800 400 4835</a>
+      <button class="cart-btn" type="button" aria-label="Cart">
+        Cart <span class="cart-count" data-cart-count>0</span>
+      </button>
+      <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" data-menu-toggle>
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" data-menu hidden>
+    <a href="#range">Shop</a>
+    <a href="#story">Our story</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <main>
+    <section class="hero" aria-label="Huely Juice">
+      <video class="hero-video" autoplay muted loop playsinline preload="auto"
+             poster="assets/img/hero-poster.jpg" data-hero-video>
+        <source src="assets/video/hero-720.mp4" type="video/mp4" media="(max-width: 900px)">
+        <source src="assets/video/hero.mp4" type="video/mp4">
+      </video>
+      <div class="hero-shade" aria-hidden="true"></div>
+
+      <div class="hero-copy">
+        <h1>Huely<br>Juice</h1>
+        <p>Cold-pressed fruit and greens that change colour with your day. Pick a mood, pour a hue.</p>
+        <a class="btn-outline" href="#range">Shop the range <span aria-hidden="true">›</span></a>
+      </div>
+
+      <aside class="product-card" aria-live="polite" data-card>
+        <img class="product-thumb" src="assets/img/berry-beet.jpg" alt="" data-card-img>
+        <div class="product-info">
+          <h2 data-card-name>Berry Beet</h2>
+          <p data-card-meta>Cold-pressed · 250 ml · ₹180</p>
+          <button class="btn-lime" type="button" data-add-current>Add to cart</button>
+        </div>
+      </aside>
+    </section>
+
+    <section class="range" id="range">
+      <div class="section-head">
+        <h2>Three moods.<br>One bottle each.</h2>
+        <p>Pressed cold every morning, bottled in glass, never heated. Each one is a single colour, top to tail.</p>
+      </div>
+      <div class="range-grid" data-range></div>
+    </section>
+
+    <section class="story" id="story">
+      <div class="story-inner">
+        <h2>Juice that changes with you.</h2>
+        <p>Some mornings are berry. Some afternoons need orange. Some evenings are all green. Huely is three cold-pressed juices, each made from whole fruit and vegetables and nothing else, so you can pour the colour that fits the moment.</p>
+        <ul class="facts">
+          <li><strong>0</strong><span>added sugar</span></li>
+          <li><strong>72h</strong><span>from press to door</span></li>
+          <li><strong>100%</strong><span>glass bottles</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="reviews" id="reviews">
+      <h2>Poured and loved</h2>
+      <div class="review-row">
+        <blockquote><p>“Berry Beet is my 4 pm reset. Tastes like actual fruit, not syrup.”</p><cite>Ananya, Bengaluru</cite></blockquote>
+        <blockquote><p>“The kiwi spinach one converted my kids to green juice. Not joking.”</p><cite>Rahul, Pune</cite></blockquote>
+        <blockquote><p>“Orange Carrot every morning. The glass bottles are a nice touch.”</p><cite>Meera, Hyderabad</cite></blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="footer-brand">
+      <span class="logo-mark" aria-hidden="true"><i></i><i></i></span>
+      <span class="logo-word">HUELY</span>
+    </div>
+    <div class="footer-cols">
+      <div><h3>Talk to us</h3><a href="tel:18004004835">1800 400 4835</a><a href="mailto:hello@huely.in">hello@huely.in</a></div>
+      <div><h3>Shop</h3><a href="#range">Berry Beet</a><a href="#range">Orange Carrot</a><a href="#range">Kiwi Spinach</a></div>
+      <div><h3>Follow</h3><a href="#">Instagram</a><a href="#">YouTube</a></div>
+    </div>
+    <p class="fine">© <span data-year></span> Huely. Cold-pressed in small batches.</p>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
